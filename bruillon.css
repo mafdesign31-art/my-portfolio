@@ -1,0 +1,38 @@
+.header .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.header .logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+header .logo div::before
+{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-bottom: 5px solid var(--bg-black-100);
+    border-left: 5px solid var(--bg-black-100);
+    bottom: 0;
+    left: 0;
+}
+.header .logo div::after
+{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-top: 5px solid var(--bg-black-100);
+    border-right: 5px solid var(--bg-black-100);
+    top: 0;
+    right: 0;
+}
+/* <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>

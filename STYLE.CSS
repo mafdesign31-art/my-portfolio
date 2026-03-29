@@ -1,0 +1,374 @@
+:root
+{
+    --bg-black-900:#f2f2fc;
+    --bg-black-100:#fdf9ff;
+     --bg-black-50:#e8dfec;
+     --text-blac-900:#302e4d;
+     --text-black-700:#504e70;
+     --font-ui: "Segoe UI", "Tahama", "Arial", sans-serif;
+     --font-ui-bold: "Segoe UI Black", "Arial Black", sans-serif;
+     --font-heading: "Segoe UI Variable", "Sehoe UI", "Verdana", sans-serif;
+     --font-code: "Cascadia Code", "Consolas", "Courier New", monospace;
+     --font-elegant: "Georgia", "Time New Roman", serif;
+}
+body
+{
+   
+    line-height: 1.5;
+    font-size: 16px;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+::before,::after
+{
+    box-sizing: border-box;
+}
+ul
+{
+    list-style: none;
+}
+.section   
+{
+    background: var(--bg-black-900);
+    min-height: 100vh;
+    display: block;
+   /* position: fixed;
+    left: 170px;
+    padding: 0 30px;
+    top: 0;
+    right: 0;
+    z-index: 0;
+    opacity: 1;*/
+    margin-left: 270px;
+    padding: 30px;
+    width: calc(100% - 270px);
+    float: right;
+}
+.hidenn
+{
+    display: none;
+}
+.contrainte
+{
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+    
+}
+.section h1
+{
+    flex: 0 0 1100px;
+    max-width: 100%;
+    text-align: center;
+    font-family: var(--font-ui-bold);
+    color: var(--text-blac-900);
+    font-weight: 700;
+    position: relative;
+}
+.header
+{
+    width: 270px;
+    background: var(--bg-black-100);
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 30px;
+    height: 100%;
+    border-right: 1px solid var(--bg-black-50);
+    z-index: 10;
+    float: left;
+}
+.header .logo 
+{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+.header .logo img 
+{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+    margin-bottom: 20px;
+    object-fit: cover;
+    
+}
+.header .logo div
+{
+    color: var(--text-blac-900);
+    font-size: 700;
+    padding: 15px 20px;
+    font-size: 30px;
+}
+.header .navbar
+{
+    margin-top: 50px;
+}
+.header .navbar li
+{
+    margin-bottom: 20px;
+    display: block;
+}
+.header .navbar li a
+{
+    font-size: 16px;
+    font-weight: 600;
+    display: block;
+    border-bottom: 1px solid var(--bg-black-50);
+    color: var(--text-blac-900);
+    padding: 5px 15px;
+}
+.header .navbar li a.active
+{
+    color: var(--skin-color);
+}
+.header .navbar li a i
+{
+    margin-right: 15px;
+}
+/* Accueil */
+.page-accueil
+{ 
+    min-height: 100vh;
+    display: flex;
+    color: var(--text-black-900);
+    align-items: center;
+    
+}
+.page-accueil .description
+{
+    flex: 0 0 60%;
+    max-width: 60%;
+}
+.page-accueil .description h3 h1 h2
+{
+    font-size: 26px;
+    margin: 15px 0;
+}
+.description h3
+{
+    font-size: 18px;
+    margin: 15px 0;
+    color: var(--text-blac-900);
+}
+.description h1
+{
+    font-family: var(--font-ui);
+    font-size: 30px;
+    font-weight: 700;
+    color: #3498db;
+}
+.description h2 
+{
+    font-size: 30px;
+    margin: 15px 0;
+    color: red;
+}
+.description h2 span 
+{
+    color: #302e4d;
+}
+.description p
+{
+    margin-bottom: 70px;
+    font-size: 20px;
+    color: var(--text-black-700);
+}
+.description a
+{
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid blue;
+    border-radius: 50%;
+    font-size: 20px;
+    color: blue;
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+}
+.description a:hover
+{
+    background: blue;
+    color: #3498db;
+    box-shadow: 0 0 20px blue;
+}
+.page-accueil .image
+{
+    flex: 0 0 40%;
+    max-width: 40%;
+    text-align: center;
+    position: relative;
+}
+.page-accueil .image img
+{
+    height: 300px;
+}
+/* A propos de moi */
+.a-propos 
+{
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.a-propos p
+{
+    flex: 0 0 100%;
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 25px;
+    color: var(--text-black-700);
+   
+}
+.a-propos .education p
+{
+   font-weight: 400;
+   padding: 1px 0;
+   font-size: 16px;
+   color: var(--text-blac-900);
+   border-bottom: 1px solid var(--bg-black-50);
+   
+}
+.a-propos .education p strong
+{
+    font-family: var(--font-heading);
+    color: #3498db;
+}
+.a-propos .education h3{
+    flex: 0 0 1100px;
+    max-width: 100%;
+    font-family: var(--font-elegant);
+    color: red ;
+    font-weight: 700;
+    position: relative;
+   
+}
+.a-propos .objectif p {
+    font-weight: 400;
+   padding: 1px 0;
+   font-size: 16px;
+   color: var(--text-blac-900);
+   border-bottom: 1px solid var(--bg-black-50);
+}
+.a-propos .valeur p {
+    font-weight: 400;
+   padding: 1px 0;
+   font-size: 16px;
+   color: var(--text-blac-900);
+   border-bottom: 1px solid var(--bg-black-50);
+}
+.a-propos .valeur p strong{
+    font-family: var(--font-heading);
+    color: #3498db;
+}
+.a-propos .mission p{
+     font-weight: 400;
+   padding: 1px 0;
+   font-size: 16px;
+   color: var(--text-blac-900);
+   border-bottom: 1px solid var(--bg-black-50);
+}
+.a-propos .vision p {
+    font-weight: 400;
+   padding: 1px 0;
+   font-size: 16px;
+   color: var(--text-blac-900);
+   border-bottom: 1px solid var(--bg-black-50);
+}
+.a-propos h2 
+{
+    flex: 0 0 1100px;
+    max-width: 100%;
+    font-family: var(--font-elegant);
+    color: blue;
+    font-weight: 700;
+    position: relative;
+}
+.a-propos .appel-action{
+    text-align: center;
+}
+.a-propos .appel-action p {
+     font-family: var(--font-elegant);
+     color: red;
+     font-size: 20px;
+
+}
+
+/* compétences */
+.competences {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.competences p {
+    flex: 0 0 100%;
+    max-width: 100%;
+    font-size: 16px;
+    line-height: 25px;
+    color: var(--text-black-700);
+}
+.competences h2 {
+    flex: 0 0 1100px;
+    max-width: 100%;
+    font-family: var(--font-elegant);
+    color: blue;
+    font-weight: 700;
+    position: relative;
+}
+.competences ul strong {
+    color: red;
+    text-align: center;
+}
+.competences li {
+     margin-bottom: 20px;
+    display: block;
+}
+.competences li i {
+    
+}
+
+/* compétences */
+.service {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.service .service-header {
+    text-align: center;
+}
+.service .service-header p{
+    text-align: center;
+}
+.service p{
+    flex: 0 0 100%;
+    max-width: 100%;
+    text-align: center;
+    font-size: 16px;
+    line-height: 25px;
+    color: var(--text-black-700);
+}
+.service li {
+    text-align: center;
+    color:red;
+    justify-content: center;ss
+}
+.service h2{
+    flex: 0 0 1100px;
+    max-width: 100%;
+    font-family: var(--font-elegant);
+    color: blue;
+    font-weight: 700;
+    position: relative;
+}
+.service li{
+    margin-bottom: 20px;
+   
+
+}
